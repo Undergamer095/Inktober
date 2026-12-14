@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: 19a00bfe27ab56f488c9724bb651b27d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4981867654178296933
+    second: Pomme_0
+  - first:
+      213: 5773722506178961019
+    second: Pomme_1
+  - first:
+      213: -1096486704364685834
+    second: Pomme_2
+  - first:
+      213: -3229309981968820445
+    second: Pomme_3
+  - first:
+      213: -2546483103613826464
+    second: Pomme_4
+  - first:
+      213: 7938368259989030669
+    second: Pomme_5
+  - first:
+      213: -7471098053753270014
+    second: Pomme_6
+  - first:
+      213: -1350803123417227104
+    second: Pomme_7
+  - first:
+      213: 1129095151625733475
+    second: Pomme_8
+  - first:
+      213: -2409013888733041280
+    second: Pomme_9
+  - first:
+      213: -3018648449449693315
+    second: Pomme_10
+  - first:
+      213: -1466568056463932722
+    second: Pomme_11
+  - first:
+      213: -8964244759232252187
+    second: Pomme_12
+  - first:
+      213: 634411154210626920
+    second: Pomme_13
+  - first:
+      213: 4023659095724267394
+    second: Pomme_14
+  - first:
+      213: 2168417417936078688
+    second: Pomme_15
+  - first:
+      213: 4254996572629962691
+    second: Pomme_16
+  - first:
+      213: 5561583459603877427
+    second: Pomme_17
+  - first:
+      213: 6372687172336174021
+    second: Pomme_18
+  - first:
+      213: -2201474724547170155
+    second: Pomme_19
+  - first:
+      213: -4035599510631302313
+    second: Pomme_20
+  - first:
+      213: -1997059942515372649
+    second: Pomme_21
+  - first:
+      213: 3741244011175737448
+    second: Pomme_22
+  - first:
+      213: -2498895163449578578
+    second: Pomme_23
+  - first:
+      213: -8000270428543280703
+    second: Pomme_24
+  - first:
+      213: -2235260144452189428
+    second: Pomme_25
+  - first:
+      213: -7412532654030635416
+    second: Pomme_26
+  - first:
+      213: 8734940521073390661
+    second: Pomme_27
+  - first:
+      213: 4181158715964549252
+    second: Pomme_28
+  - first:
+      213: 6147549156103835312
+    second: Pomme_29
+  - first:
+      213: 158344514744013989
+    second: Pomme_30
+  - first:
+      213: 7508854502037673051
+    second: Pomme_31
+  - first:
+      213: 3323377187161381053
+    second: Pomme_32
+  - first:
+      213: -6280867223344027359
+    second: Pomme_33
+  - first:
+      213: 1252676036297976225
+    second: Pomme_34
+  - first:
+      213: -2062293363710067383
+    second: Pomme_35
+  - first:
+      213: 6762020596640383338
+    second: Pomme_36
+  - first:
+      213: 967606400989330260
+    second: Pomme_37
+  - first:
+      213: -4847391927652355407
+    second: Pomme_38
+  - first:
+      213: 1972758520943948129
+    second: Pomme_39
+  - first:
+      213: 1646313512677031039
+    second: Pomme_40
+  - first:
+      213: 7592574596365872153
+    second: Pomme_41
+  - first:
+      213: 2982291756049332974
+    second: Pomme_42
+  - first:
+      213: -140814654528050917
+    second: Pomme_43
+  - first:
+      213: -445399594241177849
+    second: Pomme_44
+  - first:
+      213: -1856169492867236012
+    second: Pomme_45
+  - first:
+      213: -3162352531806745727
+    second: Pomme_46
+  - first:
+      213: -1344218826666206386
+    second: Pomme_47
+  - first:
+      213: -2096382319179553444
+    second: Pomme_48
+  - first:
+      213: -4527434084462581952
+    second: Pomme_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 156
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pomme_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 719
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ba1ba73c9dcdab0800000000000000
+      internalID: -4981867654178296933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 771
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e99746702602050800000000000000
+      internalID: 5773722506178961019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_2
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 771
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5776dd62f78c0f0800000000000000
+      internalID: -1096486704364685834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_3
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 771
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32710275eaf2f23d0800000000000000
+      internalID: -3229309981968820445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_4
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 771
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a409eeb1319acd0800000000000000
+      internalID: -2546483103613826464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_5
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 722
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07c1e88fdfba2e60800000000000000
+      internalID: 7938368259989030669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_6
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 744
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2019ce757e3515890800000000000000
+      internalID: -7471098053753270014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_7
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 744
+        width: 43
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a06a3357bbf04de0800000000000000
+      internalID: -1350803123417227104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_8
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 744
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3658446ee0a5baf00800000000000000
+      internalID: 1129095151625733475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_9
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 744
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08da517b1a6719ed0800000000000000
+      internalID: -2409013888733041280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_10
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 744
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f64cc8a3b9b16d0800000000000000
+      internalID: -3018648449449693315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_11
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 744
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec248837f14b5abe0800000000000000
+      internalID: -1466568056463932722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_12
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 744
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6fd46d2ea989380800000000000000
+      internalID: -8964244759232252187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_13
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 744
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d15406591edc800800000000000000
+      internalID: 634411154210626920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 744
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2871ae911a8e6d730800000000000000
+      internalID: 4023659095724267394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_15
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 744
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06789d02724c71e10800000000000000
+      internalID: 2168417417936078688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 709
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf0d10c6d8cc0b30800000000000000
+      internalID: 4254996572629962691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_17
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 607
+        width: 122
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e8062a0b6be2d40800000000000000
+      internalID: 5561583459603877427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_18
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 607
+        width: 123
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c349c32835507850800000000000000
+      internalID: 6372687172336174021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_19
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 607
+        width: 123
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5907d55e66ac271e0800000000000000
+      internalID: -2201474724547170155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_20
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 607
+        width: 122
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bb41960abaef7c0800000000000000
+      internalID: -4035599510631302313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_21
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 709
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d853b20940944e0800000000000000
+      internalID: -1997059942515372649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_22
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 698
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868ff203b919be330800000000000000
+      internalID: 3741244011175737448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_23
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 698
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab65aba614225dd0800000000000000
+      internalID: -2498895163449578578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_24
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 465
+        width: 122
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c99d97be6459f090800000000000000
+      internalID: -8000270428543280703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_25
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 465
+        width: 123
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03c655ddb2caf0e0800000000000000
+      internalID: -2235260144452189428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_26
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 465
+        width: 123
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e358e03d4612990800000000000000
+      internalID: -7412532654030635416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_27
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 465
+        width: 122
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544bebccf1eb83970800000000000000
+      internalID: 8734940521073390661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_28
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 316
+        width: 122
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488689e03b5760a30800000000000000
+      internalID: 4181158715964549252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_29
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 316
+        width: 123
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be42d8e26b705550800000000000000
+      internalID: 6147549156103835312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_30
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 316
+        width: 123
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4d2794f7d823200800000000000000
+      internalID: 158344514744013989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_31
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 316
+        width: 122
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b545c00d26fc43860800000000000000
+      internalID: 7508854502037673051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_32
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 171
+        width: 122
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8146791f10f1e20800000000000000
+      internalID: 3323377187161381053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_33
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 171
+        width: 123
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1296f2fa980e5d8a0800000000000000
+      internalID: -6280867223344027359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_34
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 171
+        width: 123
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a96f22d736626110800000000000000
+      internalID: 1252676036297976225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_35
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 171
+        width: 122
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d7a69bc134163e0800000000000000
+      internalID: -2062293363710067383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_36
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 78
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6100aae7e587dd50800000000000000
+      internalID: 6762020596640383338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_37
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 26
+        width: 122
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bfc5525e0ad6d00800000000000000
+      internalID: 967606400989330260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_38
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 26
+        width: 123
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b27f2179ba9abcb0800000000000000
+      internalID: -4847391927652355407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_39
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 26
+        width: 123
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1613d743c65a06b10800000000000000
+      internalID: 1972758520943948129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_40
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 26
+        width: 122
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c3a00da61e8d610800000000000000
+      internalID: 1646313512677031039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_41
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 78
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cea034e5e3e5960800000000000000
+      internalID: 7592574596365872153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_42
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 64
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea75ef1d8a336920800000000000000
+      internalID: 2982291756049332974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_43
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 56
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19afa951d9bb0ef0800000000000000
+      internalID: -140814654528050917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_44
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 4
+        width: 56
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707c62acd6f91d9f0800000000000000
+      internalID: -445399594241177849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_45
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 64
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f3bbe3eaf8d36e0800000000000000
+      internalID: -1856169492867236012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_46
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 4
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b0a1f80211d14d0800000000000000
+      internalID: -3162352531806745727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_47
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 4
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b1b206910685de0800000000000000
+      internalID: -1344218826666206386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_48
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 4
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55a4e7436728e2e0800000000000000
+      internalID: -2096382319179553444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pomme_49
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 4
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047ac9300b25b21c0800000000000000
+      internalID: -4527434084462581952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6e507abe068911342acb624826ac27af
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pomme_0: -4981867654178296933
+      Pomme_1: 5773722506178961019
+      Pomme_10: -3018648449449693315
+      Pomme_11: -1466568056463932722
+      Pomme_12: -8964244759232252187
+      Pomme_13: 634411154210626920
+      Pomme_14: 4023659095724267394
+      Pomme_15: 2168417417936078688
+      Pomme_16: 4254996572629962691
+      Pomme_17: 5561583459603877427
+      Pomme_18: 6372687172336174021
+      Pomme_19: -2201474724547170155
+      Pomme_2: -1096486704364685834
+      Pomme_20: -4035599510631302313
+      Pomme_21: -1997059942515372649
+      Pomme_22: 3741244011175737448
+      Pomme_23: -2498895163449578578
+      Pomme_24: -8000270428543280703
+      Pomme_25: -2235260144452189428
+      Pomme_26: -7412532654030635416
+      Pomme_27: 8734940521073390661
+      Pomme_28: 4181158715964549252
+      Pomme_29: 6147549156103835312
+      Pomme_3: -3229309981968820445
+      Pomme_30: 158344514744013989
+      Pomme_31: 7508854502037673051
+      Pomme_32: 3323377187161381053
+      Pomme_33: -6280867223344027359
+      Pomme_34: 1252676036297976225
+      Pomme_35: -2062293363710067383
+      Pomme_36: 6762020596640383338
+      Pomme_37: 967606400989330260
+      Pomme_38: -4847391927652355407
+      Pomme_39: 1972758520943948129
+      Pomme_4: -2546483103613826464
+      Pomme_40: 1646313512677031039
+      Pomme_41: 7592574596365872153
+      Pomme_42: 2982291756049332974
+      Pomme_43: -140814654528050917
+      Pomme_44: -445399594241177849
+      Pomme_45: -1856169492867236012
+      Pomme_46: -3162352531806745727
+      Pomme_47: -1344218826666206386
+      Pomme_48: -2096382319179553444
+      Pomme_49: -4527434084462581952
+      Pomme_5: 7938368259989030669
+      Pomme_6: -7471098053753270014
+      Pomme_7: -1350803123417227104
+      Pomme_8: 1129095151625733475
+      Pomme_9: -2409013888733041280
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

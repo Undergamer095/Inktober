@@ -176,6 +176,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EntityBrain
   _playerRenderer: {fileID: 741003621181985121}
   _dirJoystick: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  _miniatureController: {fileID: 0}
   _entityMovement: {fileID: 595078150949296416}
   _life: 100
 --- !u!1 &7917221069573149640

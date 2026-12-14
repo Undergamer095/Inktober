@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -6,6 +7,7 @@ public class EntityBrain : MonoBehaviour
 {
     [SerializeField] private SpriteRenderer _playerRenderer;
     [SerializeField] InputActionReference _dirJoystick;
+    [SerializeField] InputActionReference _jumpSpace;
     [SerializeField] MiniatureController _miniatureController;
     [SerializeField] EntityMovement _entityMovement;
 
@@ -23,20 +25,30 @@ public class EntityBrain : MonoBehaviour
         _dirJoystick.action.started += OnMoveUpdate;
         _dirJoystick.action.performed += OnMoveUpdate;
         _dirJoystick.action.canceled += OnMoveStop;
+        _jumpSpace.action.performed += OnJumpUpdate;
         _maxlife = Mathf.Clamp(_maxlife, 0, 200);
-
     }
+
+
+
     private void OnDestroy()
     {
         _dirJoystick.action.started -= OnMoveUpdate;
         _dirJoystick.action.performed -= OnMoveUpdate;
         _dirJoystick.action.canceled -= OnMoveStop;
+        _jumpSpace.action.performed -= OnJumpUpdate;
     }
     private void OnEnable()
     {
         _dirJoystick.action.Enable();
+        _jumpSpace.action.Enable();
     }
-    // Update is called once per frame
+    private void OnJumpUpdate(InputAction.CallbackContext context)
+    {
+        if (!context.performed) return;
+        _entityMovement.Jump();
+    }
+
     void OnMoveUpdate(InputAction.CallbackContext obj)
     {
         Vector2 direction = obj.ReadValue<Vector2>();
@@ -46,6 +58,7 @@ public class EntityBrain : MonoBehaviour
     void OnMoveStop(InputAction.CallbackContext obj)
     {
         _entityMovement.UpdateDirection(Vector2.zero);
+        _entityMovement.SetIsGrounded(true);
     }
 
     public void ModifyLife(int amount)
@@ -82,7 +95,10 @@ public class EntityBrain : MonoBehaviour
             float hue = Mathf.Repeat(timer * 2f, 1f);
             if(_playerRenderer != null)
             {
-                _playerRenderer.color = Color.HSVToRGB(hue, 0.8f, 1f);
+                if (!_entityMovement.isKnockedBack)
+                {
+                    _playerRenderer.color = Color.HSVToRGB(hue, 0.8f, 1f);
+                }
             }
             yield return null;
         }

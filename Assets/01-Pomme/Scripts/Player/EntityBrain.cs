@@ -58,7 +58,6 @@ public class EntityBrain : MonoBehaviour
     void OnMoveStop(InputAction.CallbackContext obj)
     {
         _entityMovement.UpdateDirection(Vector2.zero);
-        _entityMovement.SetIsGrounded(true);
     }
 
     public void ModifyLife(int amount)

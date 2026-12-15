@@ -8,6 +8,9 @@ public class EntityMovement : MonoBehaviour
     [SerializeField] private float _jumpforce = 8f;
     [SerializeField] EntityBrain _entityBrain;
     [SerializeField] SpriteRenderer _spriteRenderer;
+    [SerializeField] private LayerMask _groundLayer;
+    [SerializeField] private float _groundCheckDistance = 0.1f;
+    private Collider2D _collider;
     private float _speedModifier = 1f;
     Vector2 _direction;
     bool _isKnockedBack = false;
@@ -19,7 +22,10 @@ public class EntityMovement : MonoBehaviour
     {
         _rgb2D = GetComponent<Rigidbody2D>();
     }
-
+    private void Start()
+    {
+        _collider = GetComponentInChildren<Collider2D>();
+    }
     // Update is called once per frame
     public void UpdateDirection(Vector2 dir)
     {
@@ -27,18 +33,16 @@ public class EntityMovement : MonoBehaviour
     }
     public void Jump()
     {
-        if (!_isGrounded) return; 
-        _rgb2D.AddForce(Vector2.up * _jumpforce, ForceMode2D.Impulse);
-        _isGrounded = false;
+        if (_isGrounded)
+        {
+            _rgb2D.AddForce(Vector2.up * _jumpforce, ForceMode2D.Impulse);
+        }      
     }
     public void SetSpeedMultiplier(float multiplier)
     {
         _speedModifier =multiplier;
     }
-    public void SetIsGrounded(bool isGrounded)
-    {
-        _isGrounded=isGrounded;
-    }
+
     public void ApplyKnockback(Vector2 direction,float force)
     {
         if (_isKnockedBack) return;
@@ -59,6 +63,10 @@ public class EntityMovement : MonoBehaviour
         }
         _isKnockedBack = false;
         _spriteRenderer.color = Color.white;
+    }
+    private void Update()
+    {
+        _isGrounded = Physics2D.Raycast(_collider.bounds.center, Vector2.down, _collider.bounds.extents.y +_groundCheckDistance, _groundLayer);
     }
     private void FixedUpdate()
     {

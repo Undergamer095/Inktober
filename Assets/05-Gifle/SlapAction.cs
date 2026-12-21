@@ -27,13 +27,15 @@ public class SlapAction : MonoBehaviour
 
     private void StartSlapAction(InputAction.CallbackContext context)
     {
+        Debug.Log("Slap triggered");
         if (Time.time < _nextSlapTime) return;
-        _nextSlapTime = Time.deltaTime + _cooldown;
+        _nextSlapTime = Time.time + _cooldown;
         Collider2D[] _hits = Physics2D.OverlapCircleAll(transform.position, _hitRange, _enemiLayer);
+        Debug.Log(_hits.Length);
         foreach (Collider2D _hit in _hits)
         {
-            EntityBrain brain = _hit.transform.root.GetComponentInChildren<EntityBrain>();
-            EntityMovement movement = _hit.GetComponentInParent<EntityMovement>();
+            EnnemisBrain brain = _hit.transform.root.GetComponentInChildren<EnnemisBrain>();
+            Ennemis_Movement movement = _hit.transform.root.GetComponentInChildren<Ennemis_Movement>();
             if(brain != null && movement != null)
             {
                 Vector2 direction = (_hit.transform.position - transform.position).normalized;
@@ -42,5 +44,4 @@ public class SlapAction : MonoBehaviour
             }
         }
     }
-
 }

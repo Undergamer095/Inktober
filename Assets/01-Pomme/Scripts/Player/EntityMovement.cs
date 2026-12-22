@@ -43,7 +43,7 @@ public class EntityMovement : MonoBehaviour
         _speedModifier =multiplier;
     }
 
-    public void ApplyKnockback(Vector2 direction,float force)
+    public void ApplyKnockback(Vector3 direction,float force)
     {
         if (_isKnockedBack) return;
         if (_entityBrain.IsInvicible) return;

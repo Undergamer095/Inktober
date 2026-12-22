@@ -111,5 +111,8 @@ public class EntityBrain : MonoBehaviour
     private void Update()
     {
         Debug.Log(_life);
+        if(_life <= 0) {
+            Destroy(gameObject);
+        }
     }
 }

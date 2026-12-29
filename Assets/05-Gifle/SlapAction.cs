@@ -27,20 +27,25 @@ public class SlapAction : MonoBehaviour
 
     private void StartSlapAction(InputAction.CallbackContext context)
     {
-        Debug.Log("Slap triggered");
+        //Debug.Log("Slap triggered");
         if (Time.time < _nextSlapTime) return;
         _nextSlapTime = Time.time + _cooldown;
         Collider2D[] _hits = Physics2D.OverlapCircleAll(transform.position, _hitRange, _enemiLayer);
-        Debug.Log(_hits.Length);
+        //Debug.Log(_hits.Length);
         foreach (Collider2D _hit in _hits)
         {
             EnnemisBrain brain = _hit.transform.root.GetComponentInChildren<EnnemisBrain>();
             Ennemis_Movement movement = _hit.transform.root.GetComponentInChildren<Ennemis_Movement>();
             if(brain != null && movement != null)
             {
-                Vector2 direction = (_hit.transform.position - transform.position).normalized;
+                Vector3 direction = (_hit.transform.position - transform.position).normalized;
                 brain.ModifyLife(-_damage);
                 movement.ApplyKnockback(direction,_forceRange);
+                EnemyPanic panic = _hit.transform.root.GetComponentInChildren<EnemyPanic>();
+                if (panic != null)
+                {
+                    panic.StartPanic(transform.position);
+                }
             }
         }
     }

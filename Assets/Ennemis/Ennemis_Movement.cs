@@ -16,15 +16,15 @@ public class Ennemis_Movement : MonoBehaviour
     [SerializeField] Rigidbody2D _rgb2D;
     [SerializeField] float _Speed;
     [SerializeField] float _force = 5f;
-    [SerializeField] float _detectionRange = 0.75f;
+    [SerializeField] float _detectionRange = 0.8f;
     [SerializeField] float _hitboxRangeCharge = 5f;
     [SerializeField] GameObject _player;
     Rigidbody2D _rgb2DPlayer;
     [SerializeField] private int _damageCharge;
-    
+    private Vector3 RendererPos => _spriteRenderer.bounds.center;
     float timer = 0f;
     bool _isKnockedBack = false;
-    private Vector2 _chargeDirection;
+    private Vector3 _chargeDirection;
     private State _state;
     Vector3 _target;
     LineRenderer lineRenderer;
@@ -72,23 +72,27 @@ public class Ennemis_Movement : MonoBehaviour
 
     private void PatrolStep()
     {
+        EnemyPanic panic = GetComponentInChildren<EnemyPanic>();
         if (_isKnockedBack) return;
-        Vector3 maPosition = transform.position;
-        transform.position = Vector3.MoveTowards(transform.position, _target, _Speed * Time.deltaTime);
-        if (Vector3.Distance(maPosition, _target) <= 0.5f)
+        if (panic !=null && panic.IsPanicking) return;
+        Vector3 maPosition = RendererPos;
+        float distPlayer = Vector3.Distance(maPosition, _player.transform.position);
+
+        if (distPlayer > 0.25f && distPlayer < 2f) return;
+
+        Vector3 next = Vector3.MoveTowards(maPosition, _target, _Speed * Time.deltaTime);
+        transform.position += (next - maPosition);
+        if (Vector3.Distance(RendererPos, _target) <= 0.5f)
         {
             _target = _target == _A.position ? _B.position : _A.position;
-        }
-        if (Vector3.Distance(maPosition, _player.transform.position) > 0.5f && Vector3.Distance(maPosition, _player.transform.position) < 1.0f)
-        {
-            transform.position = maPosition;
         }
     }
     private void Aggro()
     {
         if(_player == null || _chargeAggro !=null) return;
-        float dist = Vector2.Distance(transform.position,_player.transform.position);
-        if(dist <= _detectionRange)
+        float dist = Vector2.Distance(RendererPos,_player.transform.position);
+        Debug.Log(dist);
+        if (dist <= _detectionRange)
         {
             _state = State.Windup;
             if (_state == State.Windup)
@@ -100,24 +104,23 @@ public class Ennemis_Movement : MonoBehaviour
     IEnumerator ChargeCoroutine()
     {
         float timer = 0f;
-        float signX = _player.transform.position.x < transform.position.x ? -1f : 1f;
-        Vector3 startPos = transform.position;
-        Vector3 endPos = startPos + new Vector3(signX * _hitboxRangeCharge,0f,0f);
+        float signX = _player.transform.position.x < RendererPos.x ? -1f : 1f;
+        Vector3 freezePos = transform.position;
         lineRenderer.enabled = true;
-        lineRenderer.SetPosition(0, startPos);
         while(timer < 2)
         {
-            if (!_isKnockedBack)
+            if (!_isKnockedBack) transform.position = freezePos;
+            else freezePos = transform.position;
+            Vector3 lineStart = RendererPos + new Vector3(1.25f, 0, 0);
+            if (signX < 0f)
             {
-                transform.position = startPos;
+                lineStart = RendererPos + new Vector3(-1.25f,0,0);
             }
-            if (_isKnockedBack)
-            {
-                startPos = transform.position;
-            }
+            Vector3 lineEnd = lineStart + new Vector3(signX * _hitboxRangeCharge,0f,0f);
+            lineRenderer.SetPosition(0,lineStart);
+            lineRenderer.SetPosition(1, Vector3.Lerp(lineStart,lineEnd,(timer/1)*4));
             timer += Time.deltaTime;
             _spriteRenderer.color = Color.orange;
-            lineRenderer.SetPosition(1, Vector3.Lerp(startPos, endPos, (timer / 1) *4) );
             yield return null;
         }
         timer = 0f;
@@ -136,9 +139,10 @@ public class Ennemis_Movement : MonoBehaviour
         }
         if(_state == State.Charge)
         {
-            float _signX = _player.transform.position.x < transform.position.x ? -1f : 1f;
+            float _signX = _player.transform.position.x < RendererPos.x ? -1f : 1f;
             _chargeDirection = new Vector2(_signX, 0f);
-            Collider2D[] _hits = Physics2D.OverlapCircleAll(transform.position, _hitboxRangeCharge);
+            Collider2D[] _hits = Physics2D.OverlapCircleAll(RendererPos, _hitboxRangeCharge);
+            Debug.Log(_hits.Length);
             foreach (Collider2D hit in _hits) {
                 EntityMovement movement = hit.GetComponent<EntityMovement>();
                 EntityBrain brain = hit.GetComponent<EntityBrain>();
@@ -152,7 +156,7 @@ public class Ennemis_Movement : MonoBehaviour
             timer = 0f;
             _state = State.Recover;
         }
-        if (_state == State.Recover && timer >= 0.75f)
+        if (_state == State.Recover && timer >= 1.25f)
         {
             timer = 0f;
             _state = State.Patrol;

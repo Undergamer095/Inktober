@@ -46,6 +46,11 @@ public class SlapAction : MonoBehaviour
                 {
                     panic.StartPanic(transform.position);
                 }
+                StinkCloud stinkCloud = _hit.transform.root.GetComponentInChildren<StinkCloud>();
+                if(stinkCloud != null)
+                {
+                    stinkCloud.StartStinkCloud();
+                }
             }
         }
     }

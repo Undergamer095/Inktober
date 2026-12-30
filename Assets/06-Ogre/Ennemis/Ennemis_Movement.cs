@@ -13,27 +13,47 @@ public class Ennemis_Movement : MonoBehaviour
     [SerializeField] Transform _A;
     [SerializeField] Transform _B;
     [SerializeField] SpriteRenderer _spriteRenderer;
+    private Collider2D _collider;
     [SerializeField] Rigidbody2D _rgb2D;
     [SerializeField] float _Speed;
+    [SerializeField] float _speedJump = 10f;
     [SerializeField] float _force = 5f;
     [SerializeField] float _detectionRange = 0.8f;
     [SerializeField] float _hitboxRangeCharge = 5f;
+    [SerializeField] float _detectionSautRange = 1f;
+    [Header("Player")]
     [SerializeField] GameObject _player;
+    private Collider2D[] _playerColliders;
+
+    [SerializeField] bool _isBelier;
     Rigidbody2D _rgb2DPlayer;
     [SerializeField] private int _damageCharge;
     private Vector3 RendererPos => _spriteRenderer.bounds.center;
     float timer = 0f;
+    Vector3 _target;
     bool _isKnockedBack = false;
+    [Header("Saut")]
+    RamShockwave _ramShockwave;
+    bool _isGrounded;
+    [SerializeField] float _jumpCooldown = 2f;
+    private bool _wasGrounded = true;
+    private float _nextJumpTime;
+
+    [Header("Charge")]
     private Vector3 _chargeDirection;
     private State _state;
-    Vector3 _target;
+    
     LineRenderer lineRenderer;
     private Coroutine _chargeAggro;
+
     void Start()
     {
-        if(_A != null &&  _B != null) _target = _A.position;
+        _ramShockwave = GetComponentInChildren<RamShockwave>();
+        _playerColliders = _player.GetComponentsInChildren<Collider2D>();
+        if (_A != null &&  _B != null) _target = _A.position;
         lineRenderer = GetComponent<LineRenderer>();
         _rgb2DPlayer = _player.GetComponent<Rigidbody2D>();
+        _collider = GetComponentInChildren<Collider2D>();
         if(lineRenderer != null)
         {
             lineRenderer.useWorldSpace = true;
@@ -78,7 +98,7 @@ public class Ennemis_Movement : MonoBehaviour
         Vector3 maPosition = RendererPos;
         float distPlayer = Vector3.Distance(maPosition, _player.transform.position);
 
-        if (distPlayer > 0.25f && distPlayer < 2f) return;
+        if (distPlayer > 0.25f && distPlayer < 1.25f) return;
 
         Vector3 next = Vector3.MoveTowards(maPosition, _target, _Speed * Time.deltaTime);
         transform.position += (next - maPosition);
@@ -90,6 +110,7 @@ public class Ennemis_Movement : MonoBehaviour
     private void Aggro()
     {
         if(_player == null || _chargeAggro !=null) return;
+        if (_isBelier) return;
         float dist = Vector2.Distance(RendererPos,_player.transform.position);
         Debug.Log(dist);
         if (dist <= _detectionRange)
@@ -99,6 +120,22 @@ public class Ennemis_Movement : MonoBehaviour
             {
                 _chargeAggro = StartCoroutine(ChargeCoroutine());
             }
+        }
+    }
+    private void Saut()
+    {
+        if (!_isBelier || !_isGrounded || Time.time < _nextJumpTime) return;
+        Vector3 maPositon = RendererPos;
+        float distPlayer = Vector3.Distance(maPositon, _player.transform.position);
+        if(distPlayer < _detectionSautRange)
+        {
+            _nextJumpTime = Time.time + _jumpCooldown;
+            foreach(Collider2D c in _playerColliders)
+            {
+                Physics2D.IgnoreCollision(_collider, c, true);
+            }
+            
+            _rgb2D.AddForce(Vector3.up * _speedJump, ForceMode2D.Impulse);
         }
     }
     IEnumerator ChargeCoroutine()
@@ -131,11 +168,21 @@ public class Ennemis_Movement : MonoBehaviour
     }
   void Update()
     {
+        Vector3 feet = new Vector3(_collider.bounds.center.x, _collider.bounds.min.y - 0.05f,0f);
+        _isGrounded = Physics2D.Raycast(feet, Vector2.down, _collider.bounds.extents.y + 0.1f);
+        if(_isBelier && !_wasGrounded && _isGrounded && _ramShockwave != null)
+        {
+            Debug.Log("Atterrissage détecté");
+            _ramShockwave.ActivateShockWave();
+        }
+        _wasGrounded = _isGrounded;
+
         timer += Time.deltaTime;
         if(_state == State.Patrol)
         {
             PatrolStep();
             Aggro();
+            Saut();
         }
         if(_state == State.Charge)
         {

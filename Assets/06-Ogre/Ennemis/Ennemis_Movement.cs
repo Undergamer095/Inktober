@@ -134,7 +134,6 @@ public class Ennemis_Movement : MonoBehaviour
             {
                 Physics2D.IgnoreCollision(_collider, c, true);
             }
-            
             _rgb2D.AddForce(Vector3.up * _speedJump, ForceMode2D.Impulse);
         }
     }

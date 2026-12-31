@@ -10,6 +10,7 @@ public class EntityMovement : MonoBehaviour
     [SerializeField] SpriteRenderer _spriteRenderer;
     [SerializeField] private LayerMask _groundLayer;
     [SerializeField] private float _groundCheckDistance = 0.1f;
+
     private Collider2D _collider;
     private float _speedModifier = 1f;
     Vector2 _direction;

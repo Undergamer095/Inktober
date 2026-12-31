@@ -51,6 +51,11 @@ public class SlapAction : MonoBehaviour
                 {
                     stinkCloud.StartStinkCloud();
                 }
+                PlayerConfusion playerConfusion = _hit.transform.root.GetComponentInChildren<PlayerConfusion>();
+                if(playerConfusion != null)
+                {
+                    playerConfusion.ApplyConfusion();
+                }
             }
         }
     }

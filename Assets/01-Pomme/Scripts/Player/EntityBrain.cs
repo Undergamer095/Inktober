@@ -10,7 +10,7 @@ public class EntityBrain : MonoBehaviour
     [SerializeField] InputActionReference _jumpSpace;
     [SerializeField] MiniatureController _miniatureController;
     [SerializeField] EntityMovement _entityMovement;
-
+    [SerializeField] PlayerConfusion _confusion;
     [SerializeField] private int _life = 100;
     private int _maxlife = 200;
     public int MaxLife => _maxlife;
@@ -52,6 +52,10 @@ public class EntityBrain : MonoBehaviour
     void OnMoveUpdate(InputAction.CallbackContext obj)
     {
         Vector2 direction = obj.ReadValue<Vector2>();
+        if(_confusion!= null && _confusion.IsConfused)
+        {
+            direction.x = -direction.x;
+        }
         _entityMovement.UpdateDirection(direction);
     }
 
@@ -110,7 +114,7 @@ public class EntityBrain : MonoBehaviour
     }
     private void Update()
     {
-        Debug.Log(_life);
+        //Debug.Log(_life);
         if(_life <= 0) {
             Destroy(gameObject);
         }

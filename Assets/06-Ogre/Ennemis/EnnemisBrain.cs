@@ -12,7 +12,7 @@ public class EnnemisBrain : MonoBehaviour
     }
     void Update()
     {
-        //Debug.Log("Vie ennemis " + _life);
+        Debug.Log("Vie ennemis " + _life);
         if(_life <= 0)
         {
             Destroy(transform.parent.gameObject);
